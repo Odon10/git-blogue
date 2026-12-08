@@ -1,0 +1,23 @@
+.menu{
+    height: 700px;
+    background-image:url(IMG_20230903_150458_767.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.main{
+    display: flex;
+    
+    height: 500px;
+
+    flex-flow: column wrap;
+
+   align-items: flex-start;
+
+   justify-content: space-between;
+}
+
+.main img{
+    margin: 5px 0 ;
+}
